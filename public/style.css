@@ -1,60 +1,109 @@
-body {
-  font-family: Arial, sans-serif;
-  background-color: #f7f7f7;
+/* Reset básico */
+* {
+  box-sizing: border-box;
   margin: 0;
-  padding: 20px;
-  text-align: center;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #ece9e6, #ffffff);
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
 }
 
 h1 {
-  color: #333;
+  color: #222;
+  margin-bottom: 20px;
+  font-size: 2.2em;
 }
 
 form {
-  background: white;
-  padding: 20px;
-  border-radius: 10px;
-  display: inline-block;
+  background: #ffffff;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
   text-align: left;
-  margin-bottom: 20px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+form:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
 }
 
 label {
   display: block;
-  margin-top: 10px;
+  margin-top: 15px;
+  color: #555;
+  font-weight: 500;
 }
 
 input, select, textarea {
-  width: 250px;
-  padding: 6px;
+  width: 100%;
+  padding: 10px 12px;
+  margin-top: 6px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #6c63ff;
+  box-shadow: 0 0 5px rgba(108, 99, 255, 0.3);
+  outline: none;
 }
 
 button {
-  margin-top: 15px;
-  padding: 8px 15px;
+  margin-top: 20px;
+  padding: 10px 20px;
   cursor: pointer;
-  background: #333;
+  background: #6c63ff;
   color: white;
   border: none;
-  border-radius: 5px;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background: #574fd6;
+  transform: translateY(-2px);
 }
 
 a {
-  color: #333;
+  color: #6c63ff;
   text-decoration: none;
-  margin: 10px;
+  margin: 12px;
   display: inline-block;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: #574fd6;
 }
 
 #lista {
   max-width: 800px;
-  margin: 0 auto;
-  text-align: left;
+  margin-top: 30px;
+  width: 100%;
 }
 
 .usuario {
-  background: white;
-  padding: 10px;
-  border-radius: 8px;
-  margin-bottom: 10px;
+  background: #ffffff;
+  padding: 15px 20px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.07);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.usuario:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
 }
